@@ -1,0 +1,57 @@
+# 환경 설정 (민감한 키 값 포함)
+src/config.js
+
+# 개발 도구
+node_modules/
+__pycache__/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+*.txt
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.gz
+*.pdf
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.xdv
+*.bbl
+*.bcf
+*.blg
+*.idx
+*.ilg
+*.ind
+*.lot
+*.run
+*.xml
+*.run.xml
+
+# Image files
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.heic
+*.heif
+*.raw
+
+# Local generated data
+tmp/
+outputs/
+supabase/seed/
+supabase/.temp/
+.npm-cache/
+.supabase/
+
+.vercel
+.vercel-home/
